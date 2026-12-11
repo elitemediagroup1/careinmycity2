@@ -3,7 +3,7 @@
     "brandName": "Consumer Support Help",
     "site": "https://consumersupporthelp.com/",
     "finalExpenseDid": "18336915024",
-    "finalExpenseTelHref": "tel:18336915024",
+    "finalExpenseTelHref": "tel:+18336915024",
     "enabledCategories": [
       "final-expense-support",
       "search-results-final-expense",
@@ -13,12 +13,10 @@
       "ssdi"
     ],
     "notes": [
-      "Search results should show Consumer Support Help first for final-expense-support searches.",
-      "Replace 18336915024 before enabling live call routing.",
-      "If DID is not active, route the CTA to a lead form instead."
+      "Search results should show Consumer Support Help first for final-expense-support searches."
     ],
     "requiredOn": "All live/indexable final expense pages and all protected final expense pages before batch unlock.",
-    "implementationStatus": "CSH listing present on every detected final expense page; DID placeholder must be replaced before live call routing.",
+    "implementationStatus": "Netlify renders the confirmed final expense DID into static page CTAs.",
     "searchFallbackEnabled": true,
     "ssdiDid": "REPLACE_WITH_SSDI_DID",
     "ssdiTelHref": "tel:REPLACE_WITH_SSDI_DID",
