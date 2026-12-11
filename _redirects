@@ -221,3 +221,7 @@
 /idaho/README_LLM_CARE_QUIZ_FOR_MATT.md   /404.html   404!
 /package.json   /404.html   404!
 /sitemap_all_internal_qa.xml   /404.html   404!
+/services/final-expense-support/index.html /services/final-expense/ 301!
+/services/final-expense-support /services/final-expense/ 301!
+/services/final-expense-support/ /services/final-expense/ 301!
+/services/final-expense/index.html /services/final-expense/ 301!
